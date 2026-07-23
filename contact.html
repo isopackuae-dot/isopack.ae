@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Isopack</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="index.html" class="logo"><span class="reg-mark"></span> Isopack</a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <a href="products.html" class="btn">Get a quote</a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow mono"><span class="reg-mark" style="width:14px;height:14px;"></span> Get in touch</div>
+      <h2>Contact</h2>
+      <p style="color:var(--ink-soft);max-width:46ch;margin-bottom:30px;">For a fast quote, open a product page and use the request form there — it comes straight to us with your specs already attached. For anything else, reach us directly below.</p>
+
+      <div class="info-row">
+        <span class="mono k">Email</span>
+        <a data-site="email" data-site-href="mailto" href="#"></a>
+      </div>
+      <div class="info-row">
+        <span class="mono k">Phone</span>
+        <a data-site="phone" data-site-href="tel" href="#"></a>
+      </div>
+      <div class="info-row">
+        <span class="mono k">WhatsApp</span>
+        <a data-site="whatsapp" data-site-href="whatsapp" href="#">Message us</a>
+      </div>
+      <div class="info-row">
+        <span class="mono k">Location</span>
+        <span data-site="address"></span>
+      </div>
+    </div>
+
+    <div class="quote-box">
+      <div class="mono eyebrow">General enquiry</div>
+      <h3>Send us a message</h3>
+      <p class="sub">Not ready to pick a product yet? Tell us what you need.</p>
+
+      <form id="quote-form" name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact">
+        <input type="hidden" name="product" id="quote-product-field" value="General enquiry">
+
+        <div class="field">
+          <label for="c-name">Full name</label>
+          <input id="c-name" name="name" type="text" required placeholder="Your name">
+        </div>
+        <div class="field">
+          <label for="c-email">Email</label>
+          <input id="c-email" name="email" type="email" required placeholder="you@company.com">
+        </div>
+        <div class="field">
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg" name="notes" rows="5" placeholder="How can we help?"></textarea>
+        </div>
+        <button type="submit" class="btn on-dark">Send message</button>
+      </form>
+
+      <div class="form-success" id="quote-success">
+        <span class="reg-mark" style="width:36px;height:36px;margin:0 auto;display:block;"><span class="reg-mark-circle"></span></span>
+        <h3 style="margin-top:16px;">Message sent</h3>
+        <p class="sub">Thanks for reaching out — we'll reply shortly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <a href="index.html" class="logo"><span class="reg-mark"></span> Isopack</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Isopack. All rights reserved.</span>
+      <span data-site="address"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

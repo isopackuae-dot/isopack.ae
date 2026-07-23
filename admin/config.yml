@@ -1,0 +1,55 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+publish_mode: simple
+
+collections:
+  - name: "products"
+    label: "Products"
+    files:
+      - file: "data/products.json"
+        label: "Product Catalog"
+        name: "catalog"
+        fields:
+          - label: "Products"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.category}}"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "URL slug (no spaces, e.g. paper-cups)", name: "slug", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["Paper Cups", "Paper Bags", "Sandwich Papers", "Tissue Boxes"]
+              - { label: "Short description (shown on cards)", name: "short_description", widget: "text" }
+              - { label: "Full description (shown on product page)", name: "description", widget: "text" }
+              - label: "Photos"
+                name: "images"
+                widget: "list"
+                field: { label: "Photo", name: "image", widget: "image" }
+              - label: "Specifications"
+                name: "specs"
+                widget: "list"
+                fields:
+                  - { label: "Label", name: "label", widget: "string" }
+                  - { label: "Value", name: "value", widget: "string" }
+
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - file: "data/site.json"
+        label: "Contact & Company Info"
+        name: "site"
+        fields:
+          - { label: "Company name", name: "company_name", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Phone", name: "phone", widget: "string" }
+          - { label: "WhatsApp number (digits only, e.g. 971501234567)", name: "whatsapp", widget: "string" }
+          - { label: "Email", name: "email", widget: "string" }
+          - { label: "Address", name: "address", widget: "string" }
+          - { label: "Instagram URL", name: "instagram", widget: "string", required: false }

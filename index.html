@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Isopack — Custom Printed Paper Packaging, Dubai</title>
+<meta name="description" content="Custom printed paper cups, paper bags, sandwich wrap papers and tissue boxes, made and printed in Dubai, UAE.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="index.html" class="logo"><span class="reg-mark"></span> Isopack</a>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="products.html" class="btn">Get a quote</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-frame">
+      <span class="reg-mark tl"><span class="reg-mark-circle"></span></span>
+      <span class="reg-mark tr"><span class="reg-mark-circle"></span></span>
+      <span class="reg-mark bl"><span class="reg-mark-circle"></span></span>
+      <span class="reg-mark br"><span class="reg-mark-circle"></span></span>
+
+      <div class="hero-eyebrow">
+        <div class="color-bar"><span class="c1"></span><span class="c2"></span><span class="c3"></span><span class="c4"></span></div>
+        <span class="mono">Print run open — Dubai, UAE</span>
+      </div>
+      <h1>Your brand,<br>printed on every cup and bag.</h1>
+      <p class="lede">Isopack designs and prints custom paper cups, carrier bags, food wrap papers and tissue boxes for cafés, restaurants and retailers across the UAE.</p>
+      <div class="hero-cta">
+        <a href="products.html" class="btn">Browse products</a>
+        <a href="contact.html" class="btn ghost">Talk to us</a>
+      </div>
+      <div class="stock-tags">
+        <span class="stock-tag">Full CMYK printing</span>
+        <span class="stock-tag">Food-safe stock</span>
+        <span class="stock-tag">Local Dubai production</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow mono"><span class="reg-mark" style="width:14px;height:14px;"></span> Catalog</div>
+        <h2>What we print</h2>
+        <p>Four product lines, each fully customizable to your brand and specification.</p>
+      </div>
+      <a href="products.html" class="btn ghost">View all products</a>
+    </div>
+    <div class="grid" id="featured-grid">
+      <!-- populated by js/main.js -->
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <div class="section-head" style="border:none;margin-bottom:32px;">
+      <div>
+        <div class="eyebrow mono"><span class="reg-mark" style="width:14px;height:14px;"></span> How it works</div>
+        <h2>From artwork to delivery</h2>
+      </div>
+    </div>
+    <div class="process-grid">
+      <div class="process-step">
+        <div class="mono tag">Stage — Brief</div>
+        <h3>Send your specs</h3>
+        <p>Pick a product, tell us quantity and sizing — takes two minutes.</p>
+      </div>
+      <div class="process-step">
+        <div class="mono tag">Stage — Proof</div>
+        <h3>Approve artwork</h3>
+        <p>We prepare a print-ready proof of your design for sign-off.</p>
+      </div>
+      <div class="process-step">
+        <div class="mono tag">Stage — Print</div>
+        <h3>We print locally</h3>
+        <p>Production runs in Dubai, keeping lead times short.</p>
+      </div>
+      <div class="process-step">
+        <div class="mono tag">Stage — Deliver</div>
+        <h3>Delivered to you</h3>
+        <p>Packed and delivered across the UAE.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <a href="index.html" class="logo"><span class="reg-mark"></span> Isopack</a>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Products</h4>
+          <a href="products.html?cat=Paper+Cups">Paper Cups</a>
+          <a href="products.html?cat=Paper+Bags">Paper Bags</a>
+          <a href="products.html?cat=Sandwich+Papers">Sandwich Papers</a>
+          <a href="products.html?cat=Tissue+Boxes">Tissue Boxes</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a data-site="email" data-site-href="mailto" href="#">email</a>
+          <a data-site="phone" data-site-href="tel" href="#">phone</a>
+          <a data-site="whatsapp" data-site-href="whatsapp" href="#">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Isopack. All rights reserved.</span>
+      <span data-site="address"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  initHome();
+</script>
+</body>
+</html>

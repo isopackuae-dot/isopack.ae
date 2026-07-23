@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products — Isopack</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="index.html" class="logo"><span class="reg-mark"></span> Isopack</a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn">Get a quote</a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow mono"><span class="reg-mark" style="width:14px;height:14px;"></span> Full catalog</div>
+        <h2>Products</h2>
+        <p>Every line is printed to your brand — pick a product to see sizes, stock options and request a quote.</p>
+      </div>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="products-grid"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <a href="index.html" class="logo"><span class="reg-mark"></span> Isopack</a>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a data-site="email" data-site-href="mailto" href="#">email</a>
+          <a data-site="phone" data-site-href="tel" href="#">phone</a>
+          <a data-site="whatsapp" data-site-href="whatsapp" href="#">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Isopack. All rights reserved.</span>
+      <span data-site="address"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  initProductsPage();
+</script>
+</body>
+</html>

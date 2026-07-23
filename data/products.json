@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "name": "Custom Printed Paper Cups",
+      "slug": "paper-cups",
+      "category": "Paper Cups",
+      "short_description": "Single and double-wall cups, hot or cold, printed in your brand colors.",
+      "description": "Food-safe paper cups available in single-wall and double-wall (ripple) constructions for hot or cold drinks. Fully custom CMYK or spot-color printing across the full surface, in sizes from 4oz to 22oz. Popular with cafes, juice bars, and cloud kitchens across the UAE.",
+      "images": [],
+      "specs": [
+        { "label": "Sizes", "value": "4oz \u2013 22oz" },
+        { "label": "Wall type", "value": "Single-wall / Double-wall" },
+        { "label": "Print", "value": "Full-color CMYK or spot color" },
+        { "label": "Min. order", "value": "Ask for current MOQ" }
+      ]
+    },
+    {
+      "name": "Custom Printed Paper Bags",
+      "slug": "paper-bags",
+      "category": "Paper Bags",
+      "short_description": "Kraft and white paper bags with flat or twisted handles, printed to spec.",
+      "description": "Kraft and white paper carrier bags for retail, takeaway, and delivery, with flat handle, twisted handle, or die-cut handle options. Available in a range of stock weights and sizes, printed with your logo and brand pattern.",
+      "images": [],
+      "specs": [
+        { "label": "Stock", "value": "Kraft or white paper" },
+        { "label": "Handle", "value": "Flat / Twisted / Die-cut" },
+        { "label": "Print", "value": "1\u20134 color or full CMYK" },
+        { "label": "Min. order", "value": "Ask for current MOQ" }
+      ]
+    },
+    {
+      "name": "Custom Sandwich & Food Wrap Papers",
+      "slug": "sandwich-papers",
+      "category": "Sandwich Papers",
+      "short_description": "Greaseproof wrap papers for sandwiches, burgers, and pastries.",
+      "description": "Greaseproof, food-grade wrap paper for sandwiches, burgers, wraps, and bakery items. Printed with your branding or a repeating pattern, available in sheet or roll format for kitchen use.",
+      "images": [],
+      "specs": [
+        { "label": "Material", "value": "Greaseproof food-grade paper" },
+        { "label": "Format", "value": "Sheets or rolls" },
+        { "label": "Print", "value": "1\u20132 color repeat pattern" },
+        { "label": "Min. order", "value": "Ask for current MOQ" }
+      ]
+    },
+    {
+      "name": "Custom Printed Tissue Boxes",
+      "slug": "tissue-boxes",
+      "category": "Tissue Boxes",
+      "short_description": "Branded tissue and napkin boxes for hospitality and retail counters.",
+      "description": "Custom-printed tissue and napkin boxes designed for hospitality, retail counters, and corporate gifting. Structural options include standard rectangular boxes and slim counter-top designs, finished with your brand artwork.",
+      "images": [],
+      "specs": [
+        { "label": "Board", "value": "Folding carton board" },
+        { "label": "Finish", "value": "Matte / Gloss lamination" },
+        { "label": "Print", "value": "Full CMYK" },
+        { "label": "Min. order", "value": "Ask for current MOQ" }
+      ]
+    }
+  ]
+}

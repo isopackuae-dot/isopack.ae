@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product — Isopack</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="index.html" class="logo"><span class="reg-mark"></span> Isopack</a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="products.html" class="btn ghost">All products</a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap product-detail">
+    <div>
+      <div class="gallery-main" id="gallery-main"></div>
+      <div class="gallery-thumbs" id="gallery-thumbs"></div>
+    </div>
+
+    <div>
+      <div class="pd-cat mono">
+        <span class="reg-mark" style="width:14px;height:14px;"></span>
+        <span id="pd-category"></span>
+      </div>
+      <h1 id="pd-name">Loading…</h1>
+      <p class="pd-desc" id="pd-desc"></p>
+
+      <div class="spec-sheet" id="spec-sheet"></div>
+
+      <div class="quote-box">
+        <div class="mono eyebrow">Request a quote</div>
+        <h3>Get pricing for <span id="quote-heading-product">this product</span></h3>
+        <p class="sub">Tell us your quantity and specs — we'll come back with pricing and lead time.</p>
+
+        <form id="quote-form" name="quote" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="quote">
+          <input type="hidden" name="product" id="quote-product-field" value="">
+
+          <div class="field-row">
+            <div class="field">
+              <label for="q-name">Full name</label>
+              <input id="q-name" name="name" type="text" required placeholder="Your name">
+            </div>
+            <div class="field">
+              <label for="q-company">Company</label>
+              <input id="q-company" name="company" type="text" placeholder="Business name">
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="q-email">Email</label>
+              <input id="q-email" name="email" type="email" required placeholder="you@company.com">
+            </div>
+            <div class="field">
+              <label for="q-phone">Phone / WhatsApp</label>
+              <input id="q-phone" name="phone" type="tel" placeholder="+971">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="q-qty">Quantity needed</label>
+            <input id="q-qty" name="quantity" type="text" placeholder="e.g. 10,000 units">
+          </div>
+
+          <div class="field">
+            <label for="q-notes">Print / size specs</label>
+            <textarea id="q-notes" name="notes" rows="4" placeholder="Sizes, colors, logo placement, anything else we should know"></textarea>
+          </div>
+
+          <button type="submit" class="btn on-dark">Send request</button>
+          <p class="form-note">We usually reply within one business day.</p>
+        </form>
+
+        <div class="form-success" id="quote-success">
+          <span class="reg-mark" style="width:36px;height:36px;margin:0 auto;display:block;"><span class="reg-mark-circle"></span></span>
+          <h3 style="margin-top:16px;">Request sent</h3>
+          <p class="sub">Thanks — we've received your details and will be in touch shortly.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <a href="index.html" class="logo"><span class="reg-mark"></span> Isopack</a>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a data-site="email" data-site-href="mailto" href="#">email</a>
+          <a data-site="phone" data-site-href="tel" href="#">phone</a>
+          <a data-site="whatsapp" data-site-href="whatsapp" href="#">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Isopack. All rights reserved.</span>
+      <span data-site="address"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  initProductDetail();
+</script>
+</body>
+</html>
